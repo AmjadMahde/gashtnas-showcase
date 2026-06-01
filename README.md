@@ -1,5 +1,5 @@
 Gashtnas - Platform Showcase
-You can check out the live website here: [Insert your Gashtnas link here, e.g., www.gashtnas.com]
+You can check out the live website here: [www.gashtnas.com]
 
 About the project
 Gashtnas is a travel-focused platform where I led the digital infrastructure and website interface design. A big part of my work here went beyond just coding—I also handled a lot of the branding, including the logo iterations and the overall visual identity of the project.
